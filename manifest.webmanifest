@@ -1,0 +1,8 @@
+{
+  "name": "Study me",
+  "short_name": "Study me",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f9fa",
+  "theme_color": "#a9c6d8"
+}
