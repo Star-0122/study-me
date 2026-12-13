@@ -3,6 +3,14 @@
   "short_name": "Study me",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f7f9fa",
-  "theme_color": "#a9c6d8"
+  "background_color": "#ffffff",
+  "theme_color": "#a5bfd2",
+  "icons": [
+    {
+      "src": "assets/study-me-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
